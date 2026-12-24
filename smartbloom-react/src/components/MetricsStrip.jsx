@@ -15,8 +15,8 @@ export default function MetricsStrip(){
       let accuracyCount = 0;
       const accuracyInterval = setInterval(() => {
         accuracyCount += 2;
-        if (accuracyCount >= 94) {
-          accuracyCount = 94;
+        if (accuracyCount >= 91) {
+          accuracyCount = 91;
           clearInterval(accuracyInterval);
         }
         setCounters(prev => ({ ...prev, accuracy: accuracyCount }));
