@@ -1,0 +1,9 @@
+tqdm
+hydra-core
+ultralytics
+matplotlib
+rich
+kaggle
+tensorflow
+tensorflow-datasets
+fastapi

@@ -1,0 +1,46 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# Datasets and archives
+*.zip
+*.tgz
+*.mat
+*.cache
+/PlantDisease_MERGED/
+/data/flower_classification/*
+!/data/flower_classification/class_index.json
+/data/plant_disease_detection/*
+!/data/plant_disease_detection/data.yaml
+!/data/plant_disease_detection/merge_plant_datasets.py
+
+# Training outputs (only the two models used by the backend are kept)
+runs/
+outputs/
+/exp10-new/
+*.pt
+*.pth
+/artifacts/flower_classifier/*
+!/artifacts/flower_classifier/20251116-013856/
+!/artifacts/flower_classifier/20251116-013856/best_model.pth
+!/artifacts/flower_classifier/20251110-182620/
+/artifacts/disease_detector/*
+!/artifacts/disease_detector/20251122-135445_yolo11s/
+!/artifacts/disease_detector/20251122-135445_yolo11s/weights/best.pt
+
+# Older copies of the root scripts
+/src/
+
+temp_img.jpg
+.DS_Store

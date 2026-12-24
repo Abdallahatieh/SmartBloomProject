@@ -1,0 +1,36 @@
+train: C:/SmartBloomProject/data/plant_disease_detection/PlantDisease_MERGED/images/train
+val: C:/SmartBloomProject/data/plant_disease_detection/PlantDisease_MERGED/images/valid
+
+nc: 50  # number of classes
+names:
+   [
+    # ------------------- PlantDoc (30 classes) -------------------
+    "Apple Scab Leaf", "Apple leaf", "Apple rust leaf",
+    "Bell_pepper leaf spot", "Bell_pepper leaf",
+    "Blueberry leaf", "Cherry leaf",
+    "Corn Gray leaf spot", "Corn leaf blight", "Corn rust leaf",
+    "Peach leaf",
+    "Potato leaf early blight", "Potato leaf late blight", "Potato leaf",
+    "Raspberry leaf",
+    "Soyabean leaf", "Soybean leaf",
+    "Squash Powdery mildew leaf",
+    "Strawberry leaf",
+    "Tomato Early blight leaf", "Tomato Septoria leaf spot",
+    "Tomato leaf bacterial spot", "Tomato leaf late blight",
+    "Tomato leaf mosaic virus", "Tomato leaf yellow virus", "Tomato leaf",
+    "Tomato mold leaf", "Tomato two spotted spider mites leaf",
+    "grape leaf black rot", "grape leaf",
+
+    # ------------------- Banana (9 classes) -------------------
+    "banana_bract_mosaic_virus", "banana_cordana", "banana_healthy",
+    "banana_insectpest", "banana_moko", "banana_panama",
+    "banana_pestalotiopsis", "banana_sigatoka", "banana_yb_sigatoka",
+
+    # ------------------- Chilli (6 classes) -------------------
+    "chilli_anthracnose", "chilli_healthy", "chilli_leafcurl",
+    "chilli_leafspot", "chilli_whitefly", "chilli_yellowish",
+
+    # ------------------- Radish (5 classes) -------------------
+    "radish_black_leaf_spot", "radish_downey_mildew",
+    "radish_flea_beetle", "radish_healthy", "radish_mosaic"
+]
